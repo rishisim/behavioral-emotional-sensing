@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local tooling and training artifacts
+.claude/
+catboost_info/
+
+# Environment folders
+.venv/
+venv/
+
+# Raw datasets and large upstream artifacts
+studentlife/
+Full K-EmoPhone Data/
+
+# Keep only the processed StudentLife feature matrices
+pipeline_output/*
+!pipeline_output/studentlife_stress.pkl
+!pipeline_output/studentlife_valence.pkl
+!pipeline_output/studentlife_arousal.pkl
