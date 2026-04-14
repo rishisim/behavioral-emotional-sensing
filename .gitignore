@@ -2,6 +2,8 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+AGENTS.md
+CLAUDE.md
 
 # Local tooling and training artifacts
 .claude/
